@@ -1,0 +1,22 @@
+{
+  "status": "local_unregistered",
+  "reason": "Author-side ONNX and batch checks. Independent review pending.",
+  "state_access": "proprioceptive-no-position-no-linear-velocity-v1",
+  "checkpoint_sha256": "bed75cdad22546d4f49d9ed16fa9c3eff27f673c0302ac064a7c50625de511d5",
+  "production_sha256": {
+    "tensor_adapter.py": "ec2c9c391110ca9bd1b86a05ff8b8ba365ad14f2c03b6a8b08e13edadad3676c",
+    "convert_weights.py": "a4792040e75e3b64ef607db0bfc32c3a4f4815f5ad64d21cf11182a57b1dcd3a",
+    "evaluate.py": "9e2bf3867bd4c45e231fca0d06f8c6986ac572068f895339d9dc441ba3e53423",
+    "policy.json": "bc6d33d394ed50a4d80f03a7723741497903af3e612bcc1f1e0f8871bb6901ea",
+    "validate.py": "ea2c0e3efea0a058dc149bb0b3eab76ec23a0452f167881934890fe53909baa4",
+    "provenance.json": "31a3758a62a17af372bb8201be3c6555477e9f59facec6e109f0c44c3b1d26c6",
+    "pyproject.toml": "150cff55c44bcb9363f38918d3bb77ca4f245b265dcefc7c94917667525f0a0e",
+    "uv.lock": "aae26fa34f74cfa5e3241fc30a7425f02ca420c2414778a4e30c9b01fb74a49a"
+  },
+  "evidence_sha256": {
+    "validation/checkpoint-origin.json": "7ad232bef12f64dcf8227459a07f47c933ecafca5f332d3a3d5a3a750ceecc68",
+    "validation/cpu-4096.json": "5fe727d4ac3c3b978a5644a8e0cd5f31b449f1bc0d1ac126da273db9329b7b64",
+    "validation/cuda-4096.json": "594c4c7cb308c9174ab679eb385634e5b7aa9cf0fd7a235d0fd676f4804c1df3",
+    "validation/observations.md": "464323fdfb82c3c9ad1824c2e275d3e90af34f490fd7466ee7efa1fa89533ce6"
+  }
+}

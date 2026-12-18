@@ -1,0 +1,11 @@
+{
+  "model": "TGAI-v1",
+  "organization": "TGAI Lab, Westlake University",
+  "robot": "Unitree G1 29 DoF",
+  "release": "https://huggingface.co/LuyingFeng/TGAI-v1",
+  "checkpoint": "validation/checkpoint-origin.json",
+  "core_revision": "83be9235ce9c7e407dc4c6c300a1067b40fa1525",
+  "conversion": "The original ONNX is the sole weight source. The local converter reads the graph and constants and accepts only the pinned release. The adapter constructs the unpacked history and goal directly and executes the remaining ONNX operations in batches.",
+  "selection": "Final EMA deployment export selected after comparing BONES-SEED full XY-aligned MPKPE across checkpoints. LAFAN1 was also used for model comparison.",
+  "training_overlap": "The reconstructed historical BONES-SEED training pool shares 129519 of 129561 evaluation names by unique filename stem. This measures pool overlap, not individual sampler draws. LAFAN1 was not part of the configured training pool."
+}

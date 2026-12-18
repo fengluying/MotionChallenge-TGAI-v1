@@ -1,0 +1,41 @@
+{
+  "id": "tgai-v1",
+  "control_period_s": 0.02,
+  "reference_offsets_s": [
+    0.0,
+    0.04,
+    0.12,
+    0.24,
+    0.4,
+    0.6,
+    0.84,
+    1.12,
+    1.44,
+    1.8
+  ],
+  "reference_history_s": 0,
+  "reference_preview_s": 1.8,
+  "action_mode": "joint-pd-feedforward",
+  "weights": "TGAI-v1.onnx",
+  "weights_sha256": "bed75cdad22546d4f49d9ed16fa9c3eff27f673c0302ac064a7c50625de511d5",
+  "inference_config": "policy.json",
+  "inference_config_sha256": "bc6d33d394ed50a4d80f03a7723741497903af3e612bcc1f1e0f8871bb6901ea",
+  "official": false,
+  "state_access": "proprioceptive-no-position-no-linear-velocity-v1",
+  "weights_url": "https://huggingface.co/LuyingFeng/TGAI-v1/resolve/a478bd401c539bd030dd17b683afdb42a2d229b7/TGAI-v1.onnx",
+  "tensor_entrypoint": "tensor_adapter:TGAIAdapter",
+  "tensor_conversion": "convert_weights:convert",
+  "tensor_converted_sha256": {
+    "graph.json": "c02d57a93371e60ff16517c7dc2e162e4a4d8dd8fc057ea8e4cbdcac132363f4",
+    "weights.safetensors": "8ea96294138f0deeb1f57b0b7ab97132b43fdff84113d2e1156f98ca094e62ea"
+  },
+  "tensor_assets_sha256": {
+    "tensor_adapter.py": "ec2c9c391110ca9bd1b86a05ff8b8ba365ad14f2c03b6a8b08e13edadad3676c",
+    "convert_weights.py": "a4792040e75e3b64ef607db0bfc32c3a4f4815f5ad64d21cf11182a57b1dcd3a",
+    "evaluate.py": "9e2bf3867bd4c45e231fca0d06f8c6986ac572068f895339d9dc441ba3e53423",
+    "policy.json": "bc6d33d394ed50a4d80f03a7723741497903af3e612bcc1f1e0f8871bb6901ea"
+  },
+  "observation_contract": {
+    "admission_sha256": "b044822121f0af34d46ee3108819efbc65ff400ff3a41c792e5a17ede400d035"
+  }
+}

@@ -1,0 +1,12 @@
+[project]
+name = "motionchallenge-tgai-v1"
+version = "0.1.0"
+description = "TGAI-v1 ONNX adapter for MotionChallenge"
+requires-python = ">=3.12,<3.13"
+dependencies = ["motionchallenge-core==0.2.0"]
+
+[tool.uv.sources]
+motionchallenge-core = { path = "MotionChallenge-Core", editable = true }
+
+[tool.uv]
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]

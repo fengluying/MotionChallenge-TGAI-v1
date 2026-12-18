@@ -1,0 +1,34 @@
+{
+  "reference": "Original ONNX ReferenceEvaluator, entire batch and two individual slots per tick",
+  "onnx": "1.21.0",
+  "torch": "2.14.1+cu130",
+  "device": "cuda:0",
+  "slots": 4096,
+  "ticks": 12,
+  "fixture": "synthetic random states, reversed joint order, held endpoints, selective resets",
+  "seed": 42,
+  "atol": 2e-05,
+  "rtol": 0,
+  "weights_sha256": "bed75cdad22546d4f49d9ed16fa9c3eff27f673c0302ac064a7c50625de511d5",
+  "converted_sha256": "8ea96294138f0deeb1f57b0b7ab97132b43fdff84113d2e1156f98ca094e62ea",
+  "files": {
+    "policy.json": "bc6d33d394ed50a4d80f03a7723741497903af3e612bcc1f1e0f8871bb6901ea",
+    "tensor_adapter.py": "ec2c9c391110ca9bd1b86a05ff8b8ba365ad14f2c03b6a8b08e13edadad3676c",
+    "convert_weights.py": "a4792040e75e3b64ef607db0bfc32c3a4f4815f5ad64d21cf11182a57b1dcd3a",
+    "validate.py": "ea2c0e3efea0a058dc149bb0b3eab76ec23a0452f167881934890fe53909baa4"
+  },
+  "max_abs_error": {
+    "reset_action": 0.0,
+    "reset_memory": 1.6838312149047852e-06,
+    "history": 0.0,
+    "goal": 0.0,
+    "single_action": 8.821487426757812e-06,
+    "single_target": 3.933906555175781e-06,
+    "single_memory": 1.1175870895385742e-06,
+    "action": 1.33514404296875e-05,
+    "memory": 1.8924474716186523e-06,
+    "target": 6.079673767089844e-06,
+    "control": 6.079673767089844e-06
+  },
+  "passed": true
+}
